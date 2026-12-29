@@ -73,9 +73,6 @@ CutOut is also implemented, but not used because 32x32 images are already small.
 `test_gpu.py` uses all 10,000 test images.
 
 
-## WIP
-- DenseNet
-
 
 ## References
 - K. Simonyan and A. Zisserman, "Very Deep Convolutional Networks for Large-Scale Image Recognition," ICLR, 2015.
