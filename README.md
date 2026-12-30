@@ -89,7 +89,7 @@ CutOut is also implemented, but not used because 32x32 images are already small.
 고급 딥러닝 프로그래밍 프로젝트 1 - CIFAR-10 분류
 
 VGG-16부터 110층 RoR-3까지, CIFAR-10용 CNN을 PyTorch로 처음부터 직접 구현함.
-수업 팀 프로젝트였고, 코드는 전부 내가 작성함.
+수업 팀 프로젝트였고, 코드는 전부 본인이 작성함.
 
 
 ## 상세설명
